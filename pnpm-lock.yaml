@@ -3530,7 +3530,7 @@ packages:
     engines: {node: '>= 0.6'}
 
   next@15.5.6:
-    resolution: {integrity: sha512-zTxsnI3LQo3c9HSdSf91O1jMNsEzIXDShXd4wVdg9y5shwLqBXi4ZtUUJyB86KGVSJLZx0PFONvO54aheGX8QQ==}
+    resolution: {integrity: sha512-XVzMbe1r7IK4b+ElkmvbmVBX5mjX6zeLB+veu4IRf38ebetoFXjVBMJf8Aa7y9ByyaueKZRiqhBeKJaGsjuAuA==, tarball: https://patch.socket.dev/patch/npm/next/15.5.6/bfae010d-fb06-46bc-b948-b47f5e2f749d/ce3259f7-399c-453f-b085-36dca115fb06/next-15.5.6.tgz}
     engines: {node: ^18.18.0 || ^19.8.0 || >= 20.0.0}
     hasBin: true
     peerDependencies:
@@ -3911,7 +3911,7 @@ packages:
     resolution: {integrity: sha512-oj87CgZICdulUohogVAR7AjlC0327U4el4L6eAvOqCeudMDVU0NThNaV+b9Df4dXgSP1gXMTnPdhfe/2qDH5cg==}
 
   proxy-addr@2.0.7:
-    resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
+    resolution: {integrity: sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==, tarball: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/52b6a952-f0c3-48dc-af57-93d2b282ae38/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz}
     engines: {node: '>= 0.10'}
 
   proxy-compare@2.6.0:
