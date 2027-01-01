@@ -3,3 +3,4 @@ packages:
   - 'contracts-remote'
   - 'backend'
   - 'frontend'
+trustLockfile: true
